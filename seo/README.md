@@ -2,6 +2,7 @@
 
 | Задача | Скилл |
 | --- | --- |
+| Нужно написать или переработать экспертную SEO-статью | [argokov-copywriter](argokov-copywriter/SKILL.md) |
 | Нужен общий технический аудит и список приоритетов | [seo-audit](seo-audit/SKILL.md) |
 | Нужно проверить структурированные данные | [schema](schema/SKILL.md) |
 | Нужно решить, какие страницы, ссылки и редиректы нужны | [site-architecture](site-architecture/SKILL.md) |
